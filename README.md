@@ -35,7 +35,7 @@ python get_map.py
 ```
 
 执行后会：
-1. 清空 `~/qyh_jushen_ws/maps/` 目录
+1. 清空 `~/qyh-robot-system/maps/` 目录
 2. 从机器人获取当前地图名称
 3. 下载所有地图的 JSON 数据和图片
 4. 在 `maps/` 目录生成 `current_map.txt`
@@ -43,7 +43,7 @@ python get_map.py
 ## 输出结构
 
 ```
-qyh_jushen_ws/
+qyh-robot-system/
 └── maps/
     ├── current_map.txt      # 当前地图名称
     ├── yuanchang/

@@ -10,7 +10,7 @@ Standard Robots Matrix 地图同步工具
 使用方法:
     python get_map.py
 
-输出目录: ~/qyh_jushen_ws/maps/
+输出目录: ~/qyh-robot-system/maps/
 """
 import os
 import sys
@@ -395,8 +395,8 @@ def main():
     password = matrix_config.get('password', '')
     timeout = matrix_config.get('timeout', 10)
     
-    # 输出目录: ~/qyh_jushen_ws/maps/
-    workspace_root = Path(__file__).parent.parent  # qyh_jushen_ws
+    # 输出目录: ~/qyh-robot-system/maps/
+    workspace_root = Path(__file__).parent.parent  # qyh-robot-system
     output_dir = workspace_root / "maps"
     
     base_url = f"http://{host}:{http_port}" if http_port != 80 else f"http://{host}"
